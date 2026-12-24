@@ -38,7 +38,7 @@ ol{list-style:none;padding:0;margin:30px 0 0;display:grid;gap:26px}ol h3{color:v
 
 .metin{padding:clamp(34px,5vw,64px) max(5vw,18px) 80px}.metin .ic{max-width:760px}
 .metin h1{font-size:clamp(34px,5vw,52px)}.metin h2{font-size:26px;margin-top:40px}.metin li{margin:6px 0}
-.metin a{color:#a81d2b}.ozet{background:#c9efe2;border-radius:24px;padding:10px 24px;margin:24px 0}
+.metin a:not(.dugme){color:#a81d2b}.ozet{background:#c9efe2;border-radius:24px;padding:10px 24px;margin:24px 0}
 .kaydir{overflow-x:auto}table{width:100%;border-collapse:collapse;line-height:1.4}th,td{text-align:left;vertical-align:top;padding:12px 14px 12px 0;border-bottom:2px solid #ecdcc6}th{font-weight:800}
 details{border-bottom:2px solid #ecdcc6}summary{cursor:pointer;padding:14px 0;font-size:19px;font-weight:800}details p{margin:0 0 18px}
 mark{background:var(--sun);color:var(--ink);padding:0 6px;border-radius:6px}
